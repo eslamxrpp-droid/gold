@@ -586,5 +586,11 @@
   "gold_usd_oz": 3758.9,
   "silver_usd_oz": 45.105,
   "kind": "provider_daily"
+ },
+ {
+  "date": "2026-12-09",
+  "gold_usd_oz": 3833.465,
+  "silver_usd_oz": 47.00285,
+  "kind": "provider_daily"
  }
 ]
